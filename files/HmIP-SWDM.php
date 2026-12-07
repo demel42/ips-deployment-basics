@@ -41,9 +41,13 @@ $setting = [
     1 => [
         'isMain'               => true,
         'STATE'                => [
-            'name'          => 'Zustand',
+            'name'               => 'Zustand',
+            'customProfile'      => 'HM.Door',
+            'customPresentation' => [
+                'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}', // Value Presentation
+                'TEMPLATE'     => '{9073420E-B923-8FEC-C449-B6BC775E0B13}', // HM.Door
+            ],
             'doArchive'     => true,
-            'customProfile' => 'HM.Door',
         ],
     ],
 ];

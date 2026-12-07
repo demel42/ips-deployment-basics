@@ -19,7 +19,7 @@ function HM_cmp($a, $b)
     return strcmp($a_ident, $b_ident);
 }
 
-function HM_ExtractNormalize(string $type, string $address, bool $write2file)
+function HM_ExtractNormalize(string $type, string $address, bool $write2file = false)
 {
     $ArchivID = GetLocalConfig('Archive Control');
 
@@ -64,6 +64,11 @@ function HM_ExtractNormalize(string $type, string $address, bool $write2file)
             if ($obj['ObjectIsDisabled'] == true) {
                 $item['isDisabled'] = true;
             }
+            if (IPS_GetKernelVersion() >= 8.0) {
+                if ($var['VariableCustomPresentation'] != []) {
+                    $item['customPresentation'] = $var['VariableCustomPresentation'];
+                }
+            }
             if ($var['VariableCustomProfile'] != '') {
                 $item['customProfile'] = $var['VariableCustomProfile'];
             }
@@ -93,11 +98,16 @@ function HM_ExtractNormalize(string $type, string $address, bool $write2file)
     $setting['name'] = $mainName;
     ksort($setting);
 
+    $setting = var_export($setting, true);
+    // Ersetzt "array (" durch "[" und ")" durch "]"
+    $setting = preg_replace("/\s*array\s*\(/", ' [', $setting);
+    $setting = preg_replace("/\)/", ']', $setting);
+
     $s = '<?php' . PHP_EOL;
     $s .= PHP_EOL;
     $s .= 'declare(strict_types=1);' . PHP_EOL;
     $s .= PHP_EOL;
-    $s .= '$setting = ' . var_export($setting, true) . ';' . PHP_EOL;
+    $s .= '$setting = ' . $setting . ';' . PHP_EOL;
     $s .= PHP_EOL;
     $s .= 'echo json_encode($setting);' . PHP_EOL;
 
@@ -206,10 +216,21 @@ function HM_Normalize(string $type, string $address, string $name = '', array $n
                 IPS_SetHidden($chldID, $hidden);
                 $disabled = isset($item['isDisabled']) ? $item['isDisabled'] : false;
                 IPS_SetDisabled($chldID, $disabled);
-                if (isset($item['customProfile'])) {
-                    IPS_SetVariableCustomProfile($chldID, $item['customProfile']);
+                $customPresentation = [];
+                if (IPS_GetKernelVersion() >= 8.0) {
+                    if (isset($item['customPresentation'])) {
+                        $customPresentation = $item['customPresentation'];
+                    }
+                }
+                if ($customPresentation != []) {
+                    IPS_SetVariableCustomPresentation($chldID, $customPresentation);
                 } else {
-                    IPS_SetVariableCustomProfile($chldID, '');
+                    IPS_SetVariableCustomPresentation($chldID, []);
+                    if (isset($item['customProfile'])) {
+                        IPS_SetVariableCustomProfile($chldID, $item['customProfile']);
+                    } else {
+                        IPS_SetVariableCustomProfile($chldID, '');
+                    }
                 }
                 if (isset($item['disableAction']) && $item['disableAction']) {
                     IPS_SetVariableCustomAction($chldID, 1);
@@ -330,4 +351,41 @@ function HM_Show4Type(string $type)
         $name = isset($addr2name[$addr]) ? $addr2name[$addr] : '';
         echo 'addr=' . $addr . ', name=' . $name . PHP_EOL;
     }
+}
+
+function HM_SetPresentation(string $address, string $ident, string $presentation, string $template = '', array $customPresentation = [])
+{
+    if (IPS_GetKernelVersion() < 8.0) {
+        return false;
+    }
+
+    if ($presentation != '') {
+        $r = SearchPresentationTemplate($presentation, $template);
+        if ($r == false) {
+            echo 'Unknown PRESENTATION "' . $presentation . '" and/or TEMPLATE "' . $template . '"' . PHP_EOL;
+            return false;
+        }
+        $customPresentation = array_merge($customPresentation, $r);
+    }
+
+    $instIDs = IPS_GetInstanceListByModuleID('{EE4A81C6-5C90-4DB7-AD2F-F6BBD521412E}'); // HomeMatic
+    foreach ($instIDs as $instID) {
+        $addr = IPS_GetProperty($instID, 'Address');
+        if ($addr != $address) {
+            continue;
+        }
+
+        $varID = @IPS_GetObjectIDByIdent($ident, $instID);
+        if ($varID == false) {
+            echo 'Variable "' . $ident . '" der Instanz ' . $instID . '(' . IPS_GetLocation($instID) . ') nicht gefunden' . PHP_EOL;
+            return false;
+        }
+
+        echo 'Variable ' . $varID . '(' . IPS_GetName($varID) . ') der Instanz ' . $instID . '(' . IPS_GetLocation($instID) . '): Darstellung aktualisiert' . PHP_EOL;
+
+        IPS_SetVariableCustomPresentation($varID, $customPresentation);
+        return true;
+    }
+    echo 'Instanz ' . $instID . '(' . IPS_GetLocation($instID) . ') mit Adresse "' . $addr . '" nicht gefunden' . PHP_EOL;
+    return false;
 }

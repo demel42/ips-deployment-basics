@@ -44,8 +44,12 @@ $setting = [
     1 => [
         'isMain' => true,
         'STATE'  => [
-            'name'          => 'Zustand',
-            'customProfile' => 'HM.Contact',
+            'name'               => 'Zustand',
+            'customProfile'      => 'HM.Contact',
+            'customPresentation' => [
+                'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}', // Value Presentation
+                'TEMPLATE'     => '{D7F911FE-AFC3-8617-EBF1-D19401E719D4}', // HM.Contact
+            ],
             'doArchive'     => true,
         ],
     ],

@@ -58,7 +58,7 @@ $setting = [
         ],
         'PRESENCE_DETECTION_STATE' => [
             'name'          => 'Präsenz erkannt',
-            'customProfile' => 'Local.JaNein',
+            'customProfile' => '~Presence',
         ],
     ],
 ];

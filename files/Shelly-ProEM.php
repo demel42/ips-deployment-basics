@@ -22,28 +22,44 @@ $setting = [
         'doArchive' => true,
     ],
     'aActPower' => [
-        'name'      => 'Phase A Wirkleistung',
-        'position'  => 23,
+        'name'               => 'Phase A Wirkleistung',
+        'position'           => 23,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{51ED7B46-1CF9-CA31-F00E-554FC271B026}',
+        ],
         'doArchive' => true,
     ],
     'aAprtPower' => [
-        'name'     => 'Phase A Scheinleistung',
-        'position' => 24,
+        'name'               => 'Phase A Scheinleistung',
+        'position'           => 24,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{51ED7B46-1CF9-CA31-F00E-554FC271B026}',	// Local.Leistung (Basis W)
+        ],
     ],
     'aPF' => [
         'name'     => 'Phase A Leistungsfaktor',
         'position' => 25,
     ],
     'aTotalActEnergy' => [
-        'name'            => 'Phase A Bezug',
-        'position'        => 26,
+        'name'               => 'Phase A Bezug',
+        'position'           => 26,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{9D141F21-D7B4-0E6E-48A8-83A3B091A1FB}',	// Local.Energie (Basis kWh)
+        ],
         'doArchive'       => true,
         'aggregationType' => 1,
         'ignoreZeros'     => true,
     ],
     'aTotalActRetEnergy' => [
-        'name'            => 'Phase A Einspeisung',
-        'position'        => 27,
+        'name'               => 'Phase A Einspeisung',
+        'position'           => 27,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{9D141F21-D7B4-0E6E-48A8-83A3B091A1FB}',	// Local.Energie (Basis kWh)
+        ],
         'doArchive'       => true,
         'aggregationType' => 1,
         'ignoreZeros'     => true,
@@ -58,28 +74,44 @@ $setting = [
         'doArchive' => true,
     ],
     'bActPower' => [
-        'name'      => 'Phase B Wirkleistung',
-        'position'  => 33,
+        'name'               => 'Phase B Wirkleistung',
+        'position'           => 33,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{51ED7B46-1CF9-CA31-F00E-554FC271B026}',	// Local.Leistung (Basis W)
+        ],
         'doArchive' => true,
     ],
     'bAprtPower' => [
-        'name'     => 'Phase B Scheinleistung',
-        'position' => 34,
+        'name'               => 'Phase B Scheinleistung',
+        'position'           => 34,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{51ED7B46-1CF9-CA31-F00E-554FC271B026}',	// Local.Leistung (Basis W)
+        ],
     ],
     'bPF' => [
         'name'     => 'Phase B Leistungsfaktor',
         'position' => 35,
     ],
     'bTotalActEnergy' => [
-        'name'            => 'Phase B Bezug',
-        'position'        => 36,
+        'name'               => 'Phase B Bezug',
+        'position'           => 36,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{9D141F21-D7B4-0E6E-48A8-83A3B091A1FB}',	// Local.Energie (Basis kWh)
+        ],
         'doArchive'       => true,
         'aggregationType' => 1,
         'ignoreZeros'     => true,
     ],
     'bTotalActRetEnergy' => [
-        'name'            => 'Phase B Einspeisung',
-        'position'        => 37,
+        'name'               => 'Phase B Einspeisung',
+        'position'           => 37,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{9D141F21-D7B4-0E6E-48A8-83A3B091A1FB}',	// Local.Energie (Basis kWh)
+        ],
         'doArchive'       => true,
         'aggregationType' => 1,
         'ignoreZeros'     => true,

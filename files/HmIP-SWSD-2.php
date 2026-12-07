@@ -56,7 +56,7 @@ $setting = [
             'doArchive'     => true,
         ],
         'SMOKE_LEVEL' => [
-            'name'          => 'Rauchstärke',
+            'name'          => 'erkannte Rauchstärke',
             'customProfile' => 'HM.SmokeDetectorLevel',
             'doArchive'     => true,
         ],

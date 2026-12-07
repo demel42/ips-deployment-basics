@@ -51,11 +51,12 @@ $setting = [
             'isHidden' => true,
         ],
         'MOTION' => [
-            'name'          => 'Bewegung',
+            'name'          => 'Bewegung erkannt',
             'doArchive'     => true,
         ],
         'MOTION_DETECTION_ACTIVE' => [
-            'isHidden' => true,
+            'name'          => 'Bewegungserkennung aktiv',
+            'customProfile' => 'Local.JaNein',
         ],
     ],
 ];

@@ -52,6 +52,11 @@ function Instance_ExtractNormalize(string $type, int $instID, bool $write2file)
         if ($obj['ObjectIsDisabled'] == true) {
             $item['isDisabled'] = true;
         }
+        if (IPS_GetKernelVersion() >= 8.0) {
+            if ($var['VariableCustomPresentation'] != []) {
+                $item['customPresentation'] = $var['VariableCustomPresentation'];
+            }
+        }
         if ($var['VariableCustomProfile'] != '') {
             $item['customProfile'] = $var['VariableCustomProfile'];
         }
@@ -75,7 +80,7 @@ function Instance_ExtractNormalize(string $type, int $instID, bool $write2file)
     }
     usort($items, 'Instance_cmp');
 
-    $settings = [];
+    $setting = [];
     foreach ($items as $item) {
         $ident = $item['ident'];
         $i = [];
@@ -84,14 +89,19 @@ function Instance_ExtractNormalize(string $type, int $instID, bool $write2file)
                 $i[$key] = $val;
             }
         }
-        $settings[$ident] = $i;
+        $setting[$ident] = $i;
     }
+
+    $setting = var_export($setting, true);
+    // Ersetzt "array (" durch "[" und ")" durch "]"
+    $setting = preg_replace("/\s*array\s*\(/", ' [', $setting);
+    $setting = preg_replace("/\)/", ']', $setting);
 
     $s = '<?php' . PHP_EOL;
     $s .= PHP_EOL;
     $s .= 'declare(strict_types=1);' . PHP_EOL;
     $s .= PHP_EOL;
-    $s .= '$setting = ' . var_export($settings, true) . ';' . PHP_EOL;
+    $s .= '$setting = ' . $setting . ';' . PHP_EOL;
     $s .= PHP_EOL;
     $s .= 'echo json_encode($setting);' . PHP_EOL;
 
@@ -133,8 +143,17 @@ function Instance_Normalize(int $instID, string $type)
 
     echo 'Instanz mit ' . $instID . '(' . IPS_GetLocation($instID) . ') wird als "' . $type . '" konfiguriert' . PHP_EOL;
 
-    $obj = IPS_GetObject($instID);
-    $chldIDs = $obj['ChildrenIDs'];
+    foreach ($setting as $ident => $item) {
+        if (@IPS_GetObjectIDByIdent($ident, $instID)) {
+            continue;
+        }
+        if (isset($item['create']) && $item['create']) {
+            $chldID = IPS_CreateVariable($item['variablenTyp']);
+            IPS_SetParent($chldID, $instID);
+            IPS_SetIdent($chldID, $ident);
+        }
+    }
+    $chldIDs = IPS_GetChildrenIDs($instID);
     foreach ($chldIDs as $chldID) {
         $obj = IPS_GetObject($chldID);
         if ($obj['ObjectType'] != OBJECTTYPE_VARIABLE) {
@@ -163,10 +182,21 @@ function Instance_Normalize(int $instID, string $type)
         IPS_SetHidden($chldID, $hidden);
         $disabled = isset($item['isDisabled']) ? $item['isDisabled'] : false;
         IPS_SetDisabled($chldID, $disabled);
-        if (isset($item['customProfile'])) {
-            IPS_SetVariableCustomProfile($chldID, $item['customProfile']);
+        $customPresentation = [];
+        if (IPS_GetKernelVersion() >= 8.0) {
+            if (isset($item['customPresentation'])) {
+                $customPresentation = $item['customPresentation'];
+            }
+        }
+        if ($customPresentation != []) {
+            IPS_SetVariableCustomPresentation($chldID, $customPresentation);
         } else {
-            IPS_SetVariableCustomProfile($chldID, '');
+            IPS_SetVariableCustomPresentation($chldID, []);
+            if (isset($item['customProfile'])) {
+                IPS_SetVariableCustomProfile($chldID, $item['customProfile']);
+            } else {
+                IPS_SetVariableCustomProfile($chldID, '');
+            }
         }
         if (isset($item['disableAction']) && $item['disableAction']) {
             IPS_SetVariableCustomAction($chldID, 1);

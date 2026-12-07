@@ -52,7 +52,7 @@ $setting = [
             'isHidden' => true,
         ],
         'STATE' => [
-            'name'      => 'Zustand',
+            'name'      => 'Schalter',
             'doArchive' => true,
         ],
     ],

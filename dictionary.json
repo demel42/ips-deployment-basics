@@ -1,862 +1,1216 @@
 {
-	"version": "28",
-	"tstamp": 1774428902,
-	"files": [
-		{
-			"filename": "instance-revise-helper.php",
-			"name": "Hilfsfunktionen zur Überarbeitung von Instanzen",
-			"location": "Scripte\\System-Scripte",
-			"requires": [ "GLOBAL_HELPER", "INSTANCE_REVISE_HELPER", "Archive Control", "Aktions-Scripte" ]
-		},
-		{
-			"filename": "Aeotec-Water-Sensor-7-Pro.php",
-			"name": "Aeotec Water Sensor 7 Pro",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen"
-		},
-		{
-			"filename": "Fibaro-FGCD-001.php",
-			"name": "Fibaro FGCD-001",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen"
-		},
-		{
-			"filename": "MiFlora.php",
-			"name": "MiFlora",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen"
-		},
-		{
-			"filename": "Shelly-3EM.php",
-			"name": "Shelly 3EM",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen"
-		},
-		{
-			"filename": "Shelly-Plus2PM.php",
-			"name": "Shelly Plus2PM",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen"
-		},
-		{
-			"filename": "Shelly-Plug-S-Gen3.php",
-			"name": "Shelly Plug S Gen3",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen"
-		},
-		{
-			"filename": "Shelly-PM-Mini-Gen3.php",
-			"name": "Shelly PM Mini Gen3",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen"
-		},
-		{
-			"filename": "Shelly-Pro3EM.php",
-			"name": "Shelly Pro3EM",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen"
-		},
-		{
-			"filename": "Shelly-ProEM.php",
-			"name": "Shelly ProEM",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen"
-		},
-		{
-			"filename": "Tasmota-AISIRER-AWP07L.php",
-			"name": "Tasmota AISIRER AWP07L",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen"
-		},
-		{
-			"filename": "TasmotaBT.php",
-			"name": "TasmotaBT",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen"
-		},
-		{
-			"filename": "Tasmota-Gosund-EP2.php",
-			"name": "Tasmota Gosund EP2",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen"
-		},
-		{
-			"filename": "Tasmota-NOUS-A1T.php",
-			"name": "Tasmota NOUS A1T",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen"
-		},
-		{
-			"filename": "Tasmota-Shelly25.php",
-			"name": "Tasmota Shelly 2.5",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen"
-		},
-		{
-			"filename": "HM-instance-revise-helper.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"requires": [ "GLOBAL_HELPER", "HM_INSTANCE_REVISE_HELPER", "Archive Control", "Util Control", "Aktions-Scripte", "Geräte-Typen" ]
-		},
-		{
-			"filename": "HM-CC-RT-DN.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HM-CC-RT-DN"
-		},
-		{
-			"filename": "HM-LC-Dim1TPBU-FM.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HM-LC-Dim1TPBU-FM"
-		},
-		{
-			"filename": "HM-LC-Sw1-Ba-PCB.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HM-LC-Sw1-Ba-PCB"
-		},
-		{
-			"filename": "HM-LC-Sw1-FM.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HM-LC-Sw1-FM"
-		},
-		{
-			"filename": "HM-LC-Sw2-FM.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HM-LC-Sw2-FM"
-		},
-		{
-			"filename": "HM-LC-Sw2PBU-FM.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HM-LC-Sw2PBU-FM"
-		},
-		{
-			"filename": "HM-LC-Sw4-Ba-PCB.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HM-LC-Sw4-Ba-PCB"
-		},
-		{
-			"filename": "HM-SEC-RHS.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HM-SEC-RHS"
-		},
-		{
-			"filename": "HM-SEC-SC-2.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HM-SEC-SC-2"
-		},
-		{
-			"filename": "HM-SEC-SCO.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HM-SEC-SCO"
-		},
-		{
-			"filename": "HM-SEN-MDIR-O-2.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HM-SEN-MDIR-O-2"
-		},
-		{
-			"filename": "HM-WDS10-TH-O.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HM-WDS10-TH-O"
-		},
-		{
-			"filename": "HM-WDS40-TH-1-2.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HM-WDS40-TH-1-2"
-		},
-		{
-			"filename": "HmIP-BDT.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-BDT"
-		},
-		{
-			"filename": "HmIP-BRC2.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-BRC2"
-		},
-		{
-			"filename": "HmIP-BROLL.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-BROLL"
-		},
-		{
-			"filename": "HmIP-BROLL-2.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-BROLL-2"
-		},
-		{
-			"filename": "HmIP-BS2.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-BS2"
-		},
-		{
-			"filename": "HmIP-BSM.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-BSM"
-		},
-		{
-			"filename": "HmIP-BWTH.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-BWTH"
-		},
-		{
-			"filename": "HmIP-DSD-PCB.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-DSD-PCB"
-		},
-		{
-			"filename": "HmIP-ESI.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-ESI"
-		},
-		{
-			"filename": "HmIP-eTRV-2.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-eTRV-2"
-		},
-		{
-			"filename": "HmIP-eTRV-E.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-eTRV-E"
-		},
-		{
-			"filename": "HmIP-FCI6.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-FCI6"
-		},
-		{
-			"filename": "HmIP-FDT.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-FDT"
-		},
-		{
-			"filename": "HmIP-FROLL.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-FROLL"
-		},
-		{
-			"filename": "HmIP-FSI16.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-FSI16"
-		},
-		{
-			"filename": "HmIP-FSM.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-FSM"
-		},
-		{
-			"filename": "HmIP-FSM16.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-FSM16"
-		},
-		{
-			"filename": "HmIP-HAP.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-HAP"
-		},
-		{
-			"filename": "HmIP-MOD-OC8.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-MOD-OC8"
-		},
-		{
-			"filename": "HmIP-MOD-RC8.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-MOD-RC8"
-		},
-		{
-			"filename": "HmIP-PCBS.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-PCBS"
-		},
-		{
-			"filename": "HmIP-PCBS-BAT.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-PCBS-BAT"
-		},
-		{
-			"filename": "HmIP-PSM.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-PSM"
-		},
-		{
-			"filename": "HmIP-PSM-2.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-PSM-2"
-		},
-		{
-			"filename": "HmIP-PS.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-PS"
-		},
-		{
-			"filename": "HmIP-SCI.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-SCI"
-		},
-		{
-			"filename": "HmIP-SLO.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-SLO"
-		},
-		{
-			"filename": "HmIP-SMI55-2.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-SMI55-2"
-		},
-		{
-			"filename": "HmIP-SMO.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-SMO"
-		},
-		{
-			"filename": "HmIP-SPI.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-SPI"
-		},
-		{
-			"filename": "HmIP-SRH.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-SRH"
-		},
-		{
-			"filename": "HmIP-STH.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-STH"
-		},
-		{
-			"filename": "HmIP-STHD.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-STHD"
-		},
-		{
-			"filename": "HmIP-STHO.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-STHO"
-		},
-		{
-			"filename": "HmIP-SWD.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-SWD"
-		},
-		{
-			"filename": "HmIP-SWDM.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-SWDM"
-		},
-		{
-			"filename": "HmIP-SWDO.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-SWDO"
-		},
-		{
-			"filename": "HmIP-SWDO-2.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-SWDO-2"
-		},
-		{
-			"filename": "HmIP-SWSD.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-SWSD"
-		},
-		{
-			"filename": "HmIP-SWSD-2.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-SWSD-2"
-		},
-		{
-			"filename": "HmIP-WRC2.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-WRC2"
-		},
-		{
-			"filename": "HmIP-WRC6.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-WRC6"
-		},
-		{
-			"filename": "HmIP-WRCD.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-WRCD"
-		},
-		{
-			"filename": "HmIP-WTH-1.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-WTH-1"
-		},
-		{
-			"filename": "HmIP-WTH-2.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-WTH-2"
-		},
-		{
-			"filename": "RPI-RF-MOD.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "RPI-RF-MOD"
-		},
-		{
-			"filename": "variableprofile-helper.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Hilfsfunktionen für Variablenprofile",
-			"requires": [ "GLOBAL_HELPER", "VARIABLEPROFILE_HELPER" ]
-		},
-		{
-			"filename": "Local-Kontakt.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Kontakt"
-		},
-		{
-			"filename": "Local-Alarm.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Alarm"
-		},
-		{
-			"filename": "Local-SecurityState.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.SecurityState"
-		},
-		{
-			"filename": "Local-Valve.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Valve"
-		},
-		{
-			"filename": "Local-HeizstrahlerAktion.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.HeizstrahlerAktion"
-		},
-		{
-			"filename": "Local-Temperatur.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Temperatur"
-		},
-		{
-			"filename": "Local-Wifi_F.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Wifi_F"
-		},
-		{
-			"filename": "Local-GaragentorStatus.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.GaragentorStatus"
-		},
-		{
-			"filename": "Local-Minuten_5.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Minuten_5"
-		},
-		{
-			"filename": "Local-Klingel.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Klingel"
-		},
-		{
-			"filename": "Local-Power_Consumption.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Power_Consumption"
-		},
-		{
-			"filename": "Local-Brightness.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Brightness"
-		},
-		{
-			"filename": "Local-Minuten.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Minuten"
-		},
-		{
-			"filename": "Local-SkylightWindow.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.SkylightWindow"
-		},
-		{
-			"filename": "Local-RaumTemperatur.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.RaumTemperatur"
-		},
-		{
-			"filename": "Local-GaragentorAktion.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.GaragentorAktion"
-		},
-		{
-			"filename": "Local-JaNein.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.JaNein"
-		},
-		{
-			"filename": "Local-AnAus.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.AnAus"
-		},
-		{
-			"filename": "Local-CameraMonitoring.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.CameraMonitoring"
-		},
-		{
-			"filename": "Local-Counter.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Counter"
-		},
-		{
-			"filename": "Local-Energy_AnnualConsumption.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Energy_AnnualConsumption"
-		},
-		{
-			"filename": "Local-Float0.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Float0"
-		},
-		{
-			"filename": "Local-GasCounter.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.GasCounter"
-		},
-		{
-			"filename": "Local-LightningSensor.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.LightningSensor"
-		},
-		{
-			"filename": "Local-Lux.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Lux"
-		},
-		{
-			"filename": "Local-MarkiseAktion.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.MarkiseAktion"
-		},
-		{
-			"filename": "Local-MarkiseAktivity.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.MarkiseAktivity"
-		},
-		{
-			"filename": "Local-Meldung_1.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Meldung_1"
-		},
-		{
-			"filename": "Local-Meldung_x.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Meldung_x"
-		},
-		{
-			"filename": "Local-Markise.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Markise"
-		},
-		{
-			"filename": "Local-NiederschlagText.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.NiederschlagText"
-		},
-		{
-			"filename": "Local-Percent_F.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Percent_F"
-		},
-		{
-			"filename": "Local-Presence.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Presence"
-		},
-		{
-			"filename": "Local-Rauchmelder-Kontakt.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Rauchmelder-Kontakt"
-		},
-		{
-			"filename": "Local-RaumFeuchte.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.RaumFeuchte"
-		},
-		{
-			"filename": "Local-Percent.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Percent"
-		},
-		{
-			"filename": "Local-RegenmengeText.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.RegenmengeText"
-		},
-		{
-			"filename": "Local-Sekunden.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Sekunden"
-		},
-		{
-			"filename": "Local-Wifi.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.Wifi"
-		},
-		{
-			"filename": "Local-WindDirection.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.WindDirection"
-		},
-		{
-			"filename": "Local-iPhone-Ort.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.iPhone-Ort"
-		},
-		{
-			"filename": "Local-ppm.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.ppm"
-		},
-		{
-			"filename": "Local-VentilationReason.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.VentilationReason"
-		},
-		{
-			"filename": "Local-AussenTemperatur.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.AussenTemperatur"
-		},
-		{
-			"filename": "HM-SmokeDetectorTestResult.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.SmokeDetectorTestResult"
-		},
-		{
-			"filename": "HM-SmokeDetectorChamberStatus.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.SmokeDetectorChamberStatus"
-		},
-		{
-			"filename": "HM-HeatingWindowState.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.HeatingWindowState"
-		},
-		{
-			"filename": "HM-HeatingValveLevel.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.HeatingValveLevel"
-		},
-		{
-			"filename": "HM-HeatingControlMode.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.HeatingControlMode"
-		},
-		{
-			"filename": "HM-EnergyMeterCounterStatus.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.EnergyMeterCounterStatus"
-		},
-		{
-			"filename": "HM-Door.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.Door"
-		},
-		{
-			"filename": "HM-AlReceipt.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.AlReceipt"
-		},
-		{
-			"filename": "HM-SmokeDetectorOperationTime.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.SmokeDetectorOperationTime"
-		},
-		{
-			"filename": "HM-Contact.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.Contact"
-		},
-		{
-			"filename": "HM-SmokeDetectorAlarmStatus.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.SmokeDetectorAlarmStatus"
-		},
-		{
-			"filename": "HM-ShutterPosition-Reversed.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.ShutterPosition.Reversed"
-		},
-		{
-			"filename": "HM-ShutterStatus-Reversed.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.ShutterStatus.Reversed"
-		},
-		{
-			"filename": "HM-SmokeDetectorCommand.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.SmokeDetectorCommand"
-		},
-		{
-			"filename": "HM-ShutterControl.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.ShutterControl"
-		},
-		{
-			"filename": "HM-ShutterActivity.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.ShutterActivity"
-		},
-		{
-			"filename": "HM-EnergyMeterOperationMode.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.EnergyMeterOperationMode"
-		},
-		{
-			"filename": "HM-RadiatorValveState.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.RadiatorValveState"
-		},
-		{
-			"filename": "HM-SetHeatingControlMode.php",
-			"location": "Scripte\\Aktions-Scripte",
-			"name": "HM.SetHeatingControlMode",
-			"requires": [ "GLOBAL_HELPER" ]
-		},
-		{
-			"filename": "HM-SetHeatingWindowState.php",
-			"location": "Scripte\\Aktions-Scripte",
-			"name": "HM.SetHeatingWindowState",
-			"requires": [ "GLOBAL_HELPER" ]
-		},
-		{
-			"filename": "HM-SetRadiatorControlMode.php",
-			"location": "Scripte\\Aktions-Scripte",
-			"name": "HM.SetRadiatorControlMode"
-		},
-		{
-			"filename": "HM-SetShutterControl.php",
-			"location": "Scripte\\Aktions-Scripte",
-			"name": "HM.SetShutterControl",
-			"requires": [ "GLOBAL_HELPER" ]
-		},
-		{
-			"filename": "HM-SetShutterPosition.php",
-			"location": "Scripte\\Aktions-Scripte",
-			"name": "HM.SetShutterPosition",
-			"requires": [ "GLOBAL_HELPER" ]
-		},
-		{
-			"filename": "HM-SetSmokeDetectorCommand.php",
-			"location": "Scripte\\Aktions-Scripte",
-			"name": "HM.SetSmokeDetectorCommand"
-		},
-		{
-			"filename": "HM-SetValueBoolean.php",
-			"location": "Scripte\\Aktions-Scripte",
-			"name": "HM.SetValueBoolean"
-		},
-		{
-			"filename": "HM-SetValueInteger.php",
-			"location": "Scripte\\Aktions-Scripte",
-			"name": "HM.SetValueInteger"
-		},
-		{
-			"filename": "IPS-SetValue.php",
-			"location": "Scripte\\Aktions-Scripte",
-			"name": "IPS.SetValue"
-		},
-		{
-			"filename": "create_movement-plan.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Anlegen von: Bewegungsplan",
-			"requires": [ "GLOBAL_HELPER", "Aktions-Scripte" ]
-		},
-		{
-			"filename": "create_heating-plan.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Anlegen von: Heizplan",
-			"requires": [ "GLOBAL_HELPER", "Aktions-Scripte" ]
-		},
-		{
-			"filename": "create_limit-shutter-height.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Anlegen von: Rolladenhöhe begrenzen",
-			"requires": [ "GLOBAL_HELPER", "Aktions-Scripte" ]
-		},
-		{
-			"filename": "check_link-defects.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Check Link-Defects"
-		},
-		{
-			"filename": "check_link-duplicates.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Check Link-Duplicates"
-		},
-		{
-			"filename": "check_link-references.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Check Link-References"
-		},
-		{
-			"filename": "activate_debug.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Debug aktivieren"
-		},
-		{
-			"filename": "show_ConnectControl-details.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Detail von ConnectControl anzeigen",
-			"requires": [ "Connect Control" ]
-		},
-		{
-			"filename": "global-helper.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Hilfsfunktionen",
-			"requires": [ "GLOBAL_HELPER", "Location Control", "Geräte-Typen", "NoticeBase" ]
-		},
-		{
-			"filename": "imap-helper.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Hilfsfunktionen für IMAP",
-			"requires": [ "IMAP_HELPER" ]
-		},
-		{
-			"filename": "show_instance-details.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Instanz-Details anzeigen",
-			"requires": [ "Module Control", "Store Control" ]
-		},
-		{
-			"filename": "list_libraries.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Liste der Bibliotheken"
-		},
-		{
-			"filename": "list_functions.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Liste der Funktionen"
-		},
-		{
-			"filename": "list_modules.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Liste der Module"
-		},
-		{
-			"filename": "variable-helper.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Hilfsfunktionen für Variablen",
-			"requires": [ "GLOBAL_HELPER", "VARIABLE_HELPER" ]
-		},
-		{
-			"filename": "event-helper.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "Hilfsfunktionen für Ereignisse",
-			"requires": [ "GLOBAL_HELPER", "EVENT_HELPER" ]
-		},
-		{
-			"filename": "HM-missing-device-types.php",
-			"location": "Scripte\\System-Scripte",
-			"name": "HomeMatic - fehlende Einträge in Geräte-Typen"
-		},
-		{
-			"filename": "HM-SmokeDetectorLevel.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "HM.SmokeDetectorLevel"
-		},
-		{
-			"filename": "Local-SwitchMultiState.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.SwitchMultiState"
-		},
-		{
-			"filename": "Local-SwitchPowerCycle.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
-			"name": "Local.SwitchPowerCycle"
-		},
-		{
-			"filename": "HmIP-DBB.php",
-			"location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
-			"name": "HmIP-DBB"
-		}
-	]
+    "version": 34,
+    "tstamp": 1796650330,
+    "files": [
+        {
+            "filename": "instance-revise-helper.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "requires": [
+                "GLOBAL_HELPER",
+                "INSTANCE_REVISE_HELPER",
+                "Archive Control",
+                "Aktions-Scripte"
+            ]
+        },
+        {
+            "filename": "Aeotec-Water-Sensor-7-Pro.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "name": "Aeotec Water Sensor 7 Pro",
+            "requires": []
+        },
+        {
+            "filename": "Fibaro-FGCD-001.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "name": "Fibaro FGCD-001",
+            "requires": []
+        },
+        {
+            "filename": "MiFlora.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "name": "MiFlora",
+            "requires": []
+        },
+        {
+            "filename": "Shelly-3EM.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "name": "Shelly 3EM",
+            "requires": []
+        },
+        {
+            "filename": "Shelly-Plus2PM.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "name": "Shelly Plus2PM",
+            "requires": []
+        },
+        {
+            "filename": "Shelly-Plug-S-Gen3.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "name": "Shelly Plug S Gen3",
+            "requires": []
+        },
+        {
+            "filename": "Shelly-PM-Mini-Gen3.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "name": "Shelly PM Mini Gen3",
+            "requires": []
+        },
+        {
+            "filename": "Shelly-Pro3EM.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "name": "Shelly Pro3EM",
+            "requires": []
+        },
+        {
+            "filename": "Shelly-ProEM.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "name": "Shelly ProEM",
+            "requires": []
+        },
+        {
+            "filename": "Tasmota-AISIRER-AWP07L.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "name": "Tasmota AISIRER AWP07L",
+            "requires": []
+        },
+        {
+            "filename": "TasmotaBT.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "name": "TasmotaBT",
+            "requires": []
+        },
+        {
+            "filename": "Tasmota-Gosund-EP2.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "name": "Tasmota Gosund EP2",
+            "requires": []
+        },
+        {
+            "filename": "Tasmota-NOUS-A1T.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "name": "Tasmota NOUS A1T",
+            "requires": []
+        },
+        {
+            "filename": "Tasmota-Shelly25.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von Instanzen",
+            "name": "Tasmota Shelly 2.5",
+            "requires": []
+        },
+        {
+            "filename": "HM-instance-revise-helper.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "requires": [
+                "GLOBAL_HELPER",
+                "HM_INSTANCE_REVISE_HELPER",
+                "Archive Control",
+                "Util Control",
+                "Aktions-Scripte",
+                "Geräte-Typen"
+            ]
+        },
+        {
+            "filename": "HM-CC-RT-DN.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HM-CC-RT-DN",
+            "requires": []
+        },
+        {
+            "filename": "HM-LC-Dim1TPBU-FM.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HM-LC-Dim1TPBU-FM",
+            "requires": []
+        },
+        {
+            "filename": "HM-LC-Sw1-Ba-PCB.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HM-LC-Sw1-Ba-PCB",
+            "requires": []
+        },
+        {
+            "filename": "HM-LC-Sw1-FM.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HM-LC-Sw1-FM",
+            "requires": []
+        },
+        {
+            "filename": "HM-LC-Sw2-FM.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HM-LC-Sw2-FM",
+            "requires": []
+        },
+        {
+            "filename": "HM-LC-Sw2PBU-FM.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HM-LC-Sw2PBU-FM",
+            "requires": []
+        },
+        {
+            "filename": "HM-LC-Sw4-Ba-PCB.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HM-LC-Sw4-Ba-PCB",
+            "requires": []
+        },
+        {
+            "filename": "HM-SEC-RHS.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HM-SEC-RHS",
+            "requires": []
+        },
+        {
+            "filename": "HM-SEC-SC-2.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HM-SEC-SC-2",
+            "requires": []
+        },
+        {
+            "filename": "HM-SEC-SCO.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HM-SEC-SCO",
+            "requires": []
+        },
+        {
+            "filename": "HM-SEN-MDIR-O-2.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HM-SEN-MDIR-O-2",
+            "requires": []
+        },
+        {
+            "filename": "HM-WDS10-TH-O.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HM-WDS10-TH-O",
+            "requires": []
+        },
+        {
+            "filename": "HM-WDS40-TH-1-2.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HM-WDS40-TH-1-2",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-BDT.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-BDT",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-BRC2.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-BRC2",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-BROLL.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-BROLL",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-BROLL-2.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-BROLL-2",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-BS2.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-BS2",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-BSM.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-BSM",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-BWTH.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-BWTH",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-DSD-PCB.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-DSD-PCB",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-ESI.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-ESI",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-eTRV-2.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-eTRV-2",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-eTRV-E.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-eTRV-E",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-FCI6.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-FCI6",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-FDT.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-FDT",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-FROLL.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-FROLL",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-FSI16.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-FSI16",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-FSM.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-FSM",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-FSM16.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-FSM16",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-HAP.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-HAP",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-MOD-OC8.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-MOD-OC8",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-MOD-RC8.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-MOD-RC8",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-PCBS.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-PCBS",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-PCBS-BAT.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-PCBS-BAT",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-PSM.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-PSM",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-PSM-2.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-PSM-2",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-PS.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-PS",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-SCI.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-SCI",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-SLO.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-SLO",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-SMI55-2.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-SMI55-2",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-SMO.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-SMO",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-SPI.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-SPI",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-SRH.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-SRH",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-STH.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-STH",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-STHD.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-STHD",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-STHO.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-STHO",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-SWD.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-SWD",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-SWDM.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-SWDM",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-SWDO.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-SWDO",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-SWDO-2.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-SWDO-2",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-SWSD.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-SWSD",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-SWSD-2.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-SWSD-2",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-WRC2.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-WRC2",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-WRC6.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-WRC6",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-WRCD.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-WRCD",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-WTH-1.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-WTH-1",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-WTH-2.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-WTH-2",
+            "requires": []
+        },
+        {
+            "filename": "RPI-RF-MOD.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "RPI-RF-MOD",
+            "requires": []
+        },
+        {
+            "filename": "variableprofile-helper.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Hilfsfunktionen für Variablenprofile",
+            "requires": [
+                "GLOBAL_HELPER",
+                "VARIABLEPROFILE_HELPER"
+            ]
+        },
+        {
+            "filename": "Local-Kontakt.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Kontakt",
+            "requires": []
+        },
+        {
+            "filename": "Local-Alarm.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Alarm",
+            "requires": []
+        },
+        {
+            "filename": "Local-SecurityState.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.SecurityState",
+            "requires": []
+        },
+        {
+            "filename": "Local-Valve.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Valve",
+            "requires": []
+        },
+        {
+            "filename": "Local-HeizstrahlerAktion.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.HeizstrahlerAktion",
+            "requires": []
+        },
+        {
+            "filename": "Local-Temperatur.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Temperatur",
+            "requires": []
+        },
+        {
+            "filename": "Local-Wifi_F.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Wifi_F",
+            "requires": []
+        },
+        {
+            "filename": "Local-GaragentorStatus.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.GaragentorStatus",
+            "requires": []
+        },
+        {
+            "filename": "Local-Minuten_5.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Minuten_5",
+            "requires": []
+        },
+        {
+            "filename": "Local-Klingel.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Klingel",
+            "requires": []
+        },
+        {
+            "filename": "Local-Power_Consumption.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Power_Consumption",
+            "requires": []
+        },
+        {
+            "filename": "Local-Brightness.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Brightness",
+            "requires": []
+        },
+        {
+            "filename": "Local-Minuten.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Minuten",
+            "requires": []
+        },
+        {
+            "filename": "Local-SkylightWindow.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.SkylightWindow",
+            "requires": []
+        },
+        {
+            "filename": "Local-RaumTemperatur.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.RaumTemperatur",
+            "requires": []
+        },
+        {
+            "filename": "Local-GaragentorAktion.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.GaragentorAktion",
+            "requires": []
+        },
+        {
+            "filename": "Local-JaNein.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.JaNein",
+            "requires": []
+        },
+        {
+            "filename": "Local-AnAus.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.AnAus",
+            "requires": []
+        },
+        {
+            "filename": "Local-CameraMonitoring.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.CameraMonitoring",
+            "requires": []
+        },
+        {
+            "filename": "Local-Counter.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Counter",
+            "requires": []
+        },
+        {
+            "filename": "Local-Energy_AnnualConsumption.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Energy_AnnualConsumption",
+            "requires": []
+        },
+        {
+            "filename": "Local-Float0.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Float0",
+            "requires": []
+        },
+        {
+            "filename": "Local-GasCounter.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.GasCounter",
+            "requires": []
+        },
+        {
+            "filename": "Local-LightningSensor.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.LightningSensor",
+            "requires": []
+        },
+        {
+            "filename": "Local-Lux.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Lux",
+            "requires": []
+        },
+        {
+            "filename": "Local-MarkiseAktion.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.MarkiseAktion",
+            "requires": []
+        },
+        {
+            "filename": "Local-MarkiseAktivity.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.MarkiseAktivity",
+            "requires": []
+        },
+        {
+            "filename": "Local-Meldung_1.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Meldung_1",
+            "requires": []
+        },
+        {
+            "filename": "Local-Meldung_x.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Meldung_x",
+            "requires": []
+        },
+        {
+            "filename": "Local-Markise.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Markise",
+            "requires": []
+        },
+        {
+            "filename": "Local-NiederschlagText.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.NiederschlagText",
+            "requires": []
+        },
+        {
+            "filename": "Local-Percent_F.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Percent_F",
+            "requires": []
+        },
+        {
+            "filename": "Local-Presence.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Presence",
+            "requires": []
+        },
+        {
+            "filename": "Local-Rauchmelder-Kontakt.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Rauchmelder-Kontakt",
+            "requires": []
+        },
+        {
+            "filename": "Local-RaumFeuchte.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.RaumFeuchte",
+            "requires": []
+        },
+        {
+            "filename": "Local-Percent.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Percent",
+            "requires": []
+        },
+        {
+            "filename": "Local-RegenmengeText.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.RegenmengeText",
+            "requires": []
+        },
+        {
+            "filename": "Local-Sekunden.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Sekunden",
+            "requires": []
+        },
+        {
+            "filename": "Local-Wifi.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.Wifi",
+            "requires": []
+        },
+        {
+            "filename": "Local-WindDirection.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.WindDirection",
+            "requires": []
+        },
+        {
+            "filename": "Local-iPhone-Ort.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.iPhone-Ort",
+            "requires": []
+        },
+        {
+            "filename": "Local-ppm.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.ppm",
+            "requires": []
+        },
+        {
+            "filename": "Local-VentilationReason.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.VentilationReason",
+            "requires": []
+        },
+        {
+            "filename": "Local-AussenTemperatur.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.AussenTemperatur",
+            "requires": []
+        },
+        {
+            "filename": "HM-SmokeDetectorTestResult.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.SmokeDetectorTestResult",
+            "requires": []
+        },
+        {
+            "filename": "HM-SmokeDetectorChamberStatus.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.SmokeDetectorChamberStatus",
+            "requires": []
+        },
+        {
+            "filename": "HM-HeatingWindowState.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.HeatingWindowState",
+            "requires": []
+        },
+        {
+            "filename": "HM-HeatingValveLevel.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.HeatingValveLevel",
+            "requires": []
+        },
+        {
+            "filename": "HM-HeatingControlMode.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.HeatingControlMode",
+            "requires": []
+        },
+        {
+            "filename": "HM-EnergyMeterCounterStatus.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.EnergyMeterCounterStatus",
+            "requires": []
+        },
+        {
+            "filename": "HM-Door.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.Door",
+            "requires": []
+        },
+        {
+            "filename": "HM-AlReceipt.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.AlReceipt",
+            "requires": []
+        },
+        {
+            "filename": "HM-SmokeDetectorOperationTime.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.SmokeDetectorOperationTime",
+            "requires": []
+        },
+        {
+            "filename": "HM-Contact.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.Contact",
+            "requires": []
+        },
+        {
+            "filename": "HM-SmokeDetectorAlarmStatus.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.SmokeDetectorAlarmStatus",
+            "requires": []
+        },
+        {
+            "filename": "HM-ShutterPosition-Reversed.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.ShutterPosition.Reversed",
+            "requires": []
+        },
+        {
+            "filename": "HM-ShutterStatus-Reversed.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.ShutterStatus.Reversed",
+            "requires": []
+        },
+        {
+            "filename": "HM-SmokeDetectorCommand.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.SmokeDetectorCommand",
+            "requires": []
+        },
+        {
+            "filename": "HM-ShutterControl.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.ShutterControl",
+            "requires": []
+        },
+        {
+            "filename": "HM-ShutterActivity.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.ShutterActivity",
+            "requires": []
+        },
+        {
+            "filename": "HM-EnergyMeterOperationMode.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.EnergyMeterOperationMode",
+            "requires": []
+        },
+        {
+            "filename": "HM-RadiatorValveState.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.RadiatorValveState",
+            "requires": []
+        },
+        {
+            "filename": "HM-SetHeatingControlMode.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "HM.SetHeatingControlMode",
+            "requires": [
+                "GLOBAL_HELPER"
+            ]
+        },
+        {
+            "filename": "HM-SetHeatingWindowState.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "HM.SetHeatingWindowState",
+            "requires": [
+                "GLOBAL_HELPER"
+            ]
+        },
+        {
+            "filename": "HM-SetRadiatorControlMode.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "HM.SetRadiatorControlMode",
+            "requires": []
+        },
+        {
+            "filename": "HM-SetShutterControl.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "HM.SetShutterControl",
+            "requires": [
+                "GLOBAL_HELPER"
+            ]
+        },
+        {
+            "filename": "HM-SetShutterPosition.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "HM.SetShutterPosition",
+            "requires": [
+                "GLOBAL_HELPER"
+            ]
+        },
+        {
+            "filename": "HM-SetSmokeDetectorCommand.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "HM.SetSmokeDetectorCommand",
+            "requires": []
+        },
+        {
+            "filename": "HM-SetValueBoolean.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "HM.SetValueBoolean",
+            "requires": []
+        },
+        {
+            "filename": "HM-SetValueInteger.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "HM.SetValueInteger",
+            "requires": []
+        },
+        {
+            "filename": "IPS-SetValue.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "IPS.SetValue",
+            "requires": []
+        },
+        {
+            "filename": "create_movement-plan.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Anlegen von: Bewegungsplan",
+            "requires": [
+                "GLOBAL_HELPER",
+                "Aktions-Scripte"
+            ]
+        },
+        {
+            "filename": "create_heating-plan.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Anlegen von: Heizplan",
+            "requires": [
+                "GLOBAL_HELPER",
+                "Aktions-Scripte"
+            ]
+        },
+        {
+            "filename": "create_limit-shutter-height.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Anlegen von: Rolladenhöhe begrenzen",
+            "requires": [
+                "GLOBAL_HELPER",
+                "Aktions-Scripte"
+            ]
+        },
+        {
+            "filename": "check_link-defects.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Check Link-Defects",
+            "requires": [
+                "Geräte-Typen"
+            ]
+        },
+        {
+            "filename": "check_link-duplicates.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Check Link-Duplicates",
+            "requires": [
+                "Geräte-Typen"
+            ]
+        },
+        {
+            "filename": "check_link-references.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Check Link-References",
+            "requires": []
+        },
+        {
+            "filename": "activate_debug.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Debug aktivieren",
+            "requires": []
+        },
+        {
+            "filename": "show_ConnectControl-details.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Detail von ConnectControl anzeigen",
+            "requires": [
+                "GLOBAL_HELPER",
+                "Connect Control"
+            ]
+        },
+        {
+            "filename": "global-helper.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Hilfsfunktionen",
+            "requires": [
+                "Geräte-Typen",
+                "Aktions-Scripte",
+                "NoticeBase"
+            ]
+        },
+        {
+            "filename": "imap-helper.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Hilfsfunktionen für IMAP",
+            "requires": []
+        },
+        {
+            "filename": "show_instance-details.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Instanz-Details anzeigen",
+            "requires": [
+                "GLOBAL_HELPER",
+                "Store Control",
+                "Module Control"
+            ]
+        },
+        {
+            "filename": "list_libraries.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Liste der Bibliotheken",
+            "requires": []
+        },
+        {
+            "filename": "list_functions.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Liste der Funktionen",
+            "requires": []
+        },
+        {
+            "filename": "list_modules.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Liste der Module",
+            "requires": []
+        },
+        {
+            "filename": "variable-helper.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Hilfsfunktionen für Variablen",
+            "requires": [
+                "GLOBAL_HELPER"
+            ]
+        },
+        {
+            "filename": "event-helper.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Hilfsfunktionen für Ereignisse",
+            "requires": [
+                "GLOBAL_HELPER"
+            ]
+        },
+        {
+            "filename": "HM-missing-device-types.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "HomeMatic - fehlende Einträge in Geräte-Typen",
+            "requires": [
+                "GLOBAL_HELPER",
+                "Geräte-Typen"
+            ]
+        },
+        {
+            "filename": "HM-SmokeDetectorLevel.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.SmokeDetectorLevel",
+            "requires": []
+        },
+        {
+            "filename": "Local-SwitchMultiState.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.SwitchMultiState",
+            "requires": []
+        },
+        {
+            "filename": "Local-SwitchPowerCycle.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "Local.SwitchPowerCycle",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-DBB.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-DBB",
+            "requires": []
+        },
+        {
+            "filename": "HM-SetDimmerOnOff.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "HM.SetDimmerOnOff",
+            "requires": [
+                "GLOBAL_HELPER"
+            ]
+        },
+        {
+            "filename": "HM-SetSaturation.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "HM.SetSaturation",
+            "requires": [
+                "GLOBAL_HELPER"
+            ]
+        },
+        {
+            "filename": "Shelly-PowerSwitch.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "Shelly.PowerSwitch",
+            "requires": [
+                "GLOBAL_HELPER"
+            ]
+        },
+        {
+            "filename": "Shelly-PowerCycle.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "Shelly.PowerCycle",
+            "requires": [
+                "GLOBAL_HELPER"
+            ]
+        },
+        {
+            "filename": "HM-SetDimmerState.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "HM.SetDimmerState",
+            "requires": [
+                "GLOBAL_HELPER"
+            ]
+        },
+        {
+            "filename": "HM-SetDimmerLevel.php",
+            "location": "Scripte\\Aktions-Scripte",
+            "name": "HM.SetDimmerLevel",
+            "requires": [
+                "GLOBAL_HELPER"
+            ]
+        },
+        {
+            "filename": "list_installed-module-libraries.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Installierte Modul-Libraries",
+            "requires": []
+        },
+        {
+            "filename": "create_Shelly-PowerCycle.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Anlegen von: Shelly PowerCycle",
+            "requires": [
+                "GLOBAL_HELPER",
+                "Aktions-Scripte"
+            ]
+        },
+        {
+            "filename": "list_presentation-and-templates.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Liste der Darstellungen und Templates",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-FSI6.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-FSI6",
+            "requires": []
+        },
+        {
+            "filename": "HmIP-RGBW-RGBW.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "HmIP-RGBW_RGBW",
+            "requires": []
+        },
+        {
+            "filename": "ELV-SH-CTH.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen zur Überarbeitung von HomeMatic-Instanzen",
+            "name": "ELV-SH-CTH",
+            "requires": []
+        },
+        {
+            "filename": "create_variablenprofile.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Variablenprofile anlegen",
+            "requires": [
+                "VARIABLEPROFILE_HELPER"
+            ]
+        },
+        {
+            "filename": "create_switch-timetable.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Anlegen von: Schaltplan",
+            "requires": [
+                "GLOBAL_HELPER",
+                "Aktions-Scripte"
+            ]
+        },
+        {
+            "filename": "decode_HomeMatic-QR.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "HomeMatic - QR dekodieren",
+            "requires": [
+                "GLOBAL_HELPER"
+            ]
+        },
+        {
+            "filename": "list_childs-of-parent.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Liste der Children eines Parent",
+            "requires": []
+        },
+        {
+            "filename": "HM-RGBW-Level.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.RGBW_Level",
+            "requires": []
+        },
+        {
+            "filename": "HM-Window.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.Window",
+            "requires": []
+        },
+        {
+            "filename": "HM-RGBW-HUE.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.RGBW_HUE",
+            "requires": []
+        },
+        {
+            "filename": "HM-RGBW-ColorTemperature.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.RGBW_ColorTemperature",
+            "requires": []
+        },
+        {
+            "filename": "HM-RGBW-Saturation.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
+            "name": "HM.RGBW_Saturation",
+            "requires": []
+        }
+    ]
 }

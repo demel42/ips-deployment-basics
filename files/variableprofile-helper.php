@@ -9,6 +9,9 @@ function VariableProfile_Extract(string $ident, bool $write2file)
     if (IPS_VariableProfileExists($ident)) {
         $vp = IPS_GetVariableProfile($ident);
         $s = var_export($vp, true);
+        // Ersetzt "array (" durch "[" und ")" durch "]"
+        $s = preg_replace("/\s*array\s*\(/", ' [', $s);
+        $s = preg_replace("/\)/", ']', $s);
         $lines = explode(PHP_EOL, $s);
         foreach ($lines as $index => $line) {
             $lines[$index] = preg_replace_callback_array(
@@ -36,7 +39,7 @@ function VariableProfile_Extract(string $ident, bool $write2file)
         $s .= 'echo json_encode($setting);' . PHP_EOL;
 
         if ($write2file) {
-            GetLocalConfig('VARIABLEPROFILE_HELPER');
+            $parID = GetLocalConfig('VARIABLEPROFILE_HELPER');
             $scriptID = @IPS_GetScriptIDByName($ident, $parID);
             if ($scriptID == false) {
                 echo 'Skript "' . $ident . '" wird angelegt' . PHP_EOL;

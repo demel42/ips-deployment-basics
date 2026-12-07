@@ -41,9 +41,9 @@ $setting = [
             'isHidden' => true,
         ],
         'BOOST_MODE' => [
-            'name'          => 'Boost',
-            'customProfile' => '~Switch',
-            'customAction'  => 'HM.SetValueBoolean',
+            'isHidden'      => true,
+            'isDisabled'    => true,
+            'disableAction' => true,
         ],
         'BOOST_TIME' => [
             'isHidden' => true,
@@ -52,7 +52,7 @@ $setting = [
             'isHidden' => true,
         ],
         'HEATING_COOLING' => [
-            'isHidden'      => true,
+            'isHidden' => true,
         ],
         'HUMIDITY' => [
             'name'          => 'Luftfeuchte',
@@ -83,7 +83,11 @@ $setting = [
             'customAction'  => 'HM.SetHeatingControlMode',
         ],
         'SET_POINT_TEMPERATURE' => [
-            'name'          => 'Soll-Temperatur',
+            'name'               => 'Soll-Temperatur',
+            'customPresentation' => [
+                'PRESENTATION' => '{6B9CAEEC-5958-C223-30F7-BD36569FC57A}',	// Slider
+                'TEMPLATE'     => '{F5E5B323-FD88-8CD5-7181-AD1581B6E431}',	// Local.Raumtemperatur
+            ],
             'doArchive'     => true,
         ],
         'SWITCH_POINT_OCCURED' => [

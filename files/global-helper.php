@@ -115,7 +115,7 @@ function HM_SwitchPowerOn($instID)
     $r = @RequestAction(IPS_GetObjectIDByIdent('STATE', $instID), true);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($instID) . '\\STATE, true) failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -128,7 +128,7 @@ function HM_SwitchPowerOff($instID)
     $r = @RequestAction(IPS_GetObjectIDByIdent('STATE', $instID), false);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($instID) . '\\STATE, false) failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -143,7 +143,7 @@ function HM_SwitchPowerToggle($instID)
     $r = @RequestAction(IPS_GetObjectIDByIdent('STATE', $instID), $new_state);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($instID) . '\\STATE, ' . bool2str($new_state) . ') failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -162,7 +162,7 @@ function HM_SwitchPowerPulse($instID, $delay)
     $r = @RequestAction(IPS_GetObjectIDByIdent('STATE', $instID), true);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($instID) . '\\STATE, true) failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -171,7 +171,7 @@ function HM_SwitchPowerPulse($instID, $delay)
     $r = @RequestAction(IPS_GetObjectIDByIdent('STATE', $instID), false);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($instID) . '\\STATE, false) failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -202,7 +202,7 @@ function HM_DimmerOn($instID)
     $r = @RequestAction(IPS_GetObjectIDByIdent('LEVEL', $chan), $level);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($chan) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan) . '\\LEVEL, ' . $level . ') failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -217,7 +217,7 @@ function HM_DimmerOff($instID)
     $r = @RequestAction(IPS_GetObjectIDByIdent('LEVEL', $chan), $level);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($chan) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan) . '\\LEVEL, ' . $level . ') failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -236,7 +236,7 @@ function HM_DimmerBrighter($instID)
     $r = @RequestAction(IPS_GetObjectIDByIdent('LEVEL', $chan), $level);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($chan) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan) . '\\LEVEL, ' . $level . ') failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -255,7 +255,7 @@ function HM_DimmerDarker($instID)
     $r = @RequestAction(IPS_GetObjectIDByIdent('LEVEL', $chan), $level);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($chan) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan) . '\\LEVEL, ' . $level . ') failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -276,7 +276,7 @@ function HM_DimmerSetLevel($instID, $level)
     $r = @RequestAction(IPS_GetObjectIDByIdent('LEVEL', $chan), $level);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($chan) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan) . '\\LEVEL, ' . $level . ') failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -322,7 +322,7 @@ function HM_ThermoSetMode($instID, $mode)
                     $r = @RequestAction(IPS_GetObjectIDByIdent('AUTO_MODE', $chan1), true);
                     $duration = round(microtime(true) - $time_start, 2);
                     if ($r == false) {
-                        echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
+                        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
                         $n = HM_PauseWrites();
                         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan1) . '\\AUTO_MODE, true) failed after ' . $duration . 's, paused ' . $n . 's');
                     }
@@ -333,7 +333,7 @@ function HM_ThermoSetMode($instID, $mode)
                     $r = @RequestAction(IPS_GetObjectIDByIdent('MANU_MODE', $chan1), $f);
                     $duration = round(microtime(true) - $time_start, 2);
                     if ($r == false) {
-                        echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
+                        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
                         $n = HM_PauseWrites();
                         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan1) . '\\MANU_MODE, ' . $f . ') failed after ' . $duration . 's, paused ' . $n . 's');
                     }
@@ -349,7 +349,7 @@ function HM_ThermoSetMode($instID, $mode)
                     }
                     break;
                 default:
-                    echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . '): unsupported mode \'' . $mode . '\'' . PHP_EOL;
+                    // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . '): unsupported mode \'' . $mode . '\'' . PHP_EOL;
                     break;
             }
             break;
@@ -365,7 +365,7 @@ function HM_ThermoSetMode($instID, $mode)
                     $r = @RequestAction(IPS_GetObjectIDByIdent('SET_POINT_MODE', $chan1), 0);
                     $duration = round(microtime(true) - $time_start, 2);
                     if ($r == false) {
-                        echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
+                        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
                         $n = HM_PauseWrites();
                         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan1) . '\\SET_POINT_MODE, 0) failed after ' . $duration . 's, paused ' . $n . 's');
                     }
@@ -375,18 +375,18 @@ function HM_ThermoSetMode($instID, $mode)
                     $r = @RequestAction(IPS_GetObjectIDByIdent('SET_POINT_MODE', $chan1), 1);
                     $duration = round(microtime(true) - $time_start, 2);
                     if ($r == false) {
-                        echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
+                        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
                         $n = HM_PauseWrites();
                         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan1) . '\\SET_POINT_MODE, 1) failed after ' . $duration . 's, paused ' . $n . 's');
                     }
                     break;
                 default:
-                    echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . '): unsupported mode \'' . $mode . '\'' . PHP_EOL;
+                    // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . '): unsupported mode \'' . $mode . '\'' . PHP_EOL;
                     break;
             }
             break;
         default:
-            echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . '): unsupported type \'' . $type . '\'' . PHP_EOL;
+            // echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . '): unsupported type \'' . $type . '\'' . PHP_EOL;
             break;
     }
     return $r;
@@ -412,7 +412,7 @@ function HM_ThermoGetMode($instID)
             $mode = HM_ThermoMode2Str($mode);
             break;
         default:
-            echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . '): unsupported type \'' . $type . '\'' . PHP_EOL;
+            // echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . '): unsupported type \'' . $type . '\'' . PHP_EOL;
             $mode = '';
             break;
     }
@@ -431,7 +431,7 @@ function HM_ThermoSetTemperature($instID, $value)
             $r = @RequestAction(IPS_GetObjectIDByIdent('MANU_MODE', $chan1), $value);
             $duration = round(microtime(true) - $time_start, 2);
             if ($r == false) {
-                echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
+                // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
                 $n = HM_PauseWrites();
                 IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan1) . '\\MANU_MODE, ' . $value . ') failed after ' . $duration . 's, paused ' . $n . 's');
             }
@@ -446,7 +446,7 @@ function HM_ThermoSetTemperature($instID, $value)
             $r = @RequestAction(IPS_GetObjectIDByIdent('SET_POINT_TEMPERATURE', $chan1), $value);
             $duration = round(microtime(true) - $time_start, 2);
             if ($r == false) {
-                echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
+                // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
                 $n = HM_PauseWrites();
                 IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan1) . '\\SET_POINT_TEMPERATURE, ' . $value . ') failed after ' . $duration . 's, paused ' . $n . 's');
             }
@@ -454,13 +454,13 @@ function HM_ThermoSetTemperature($instID, $value)
             $r = @RequestAction(IPS_GetObjectIDByIdent('SET_POINT_MODE', $chan1), 1);
             $duration = round(microtime(true) - $time_start, 2);
             if ($r == false) {
-                echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
+                // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
                 $n = HM_PauseWrites();
                 IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan1) . '\\SET_POINT_MODE, 1) failed after ' . $duration . 's, paused ' . $n . 's');
             }
             break;
         default:
-            echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . '): unsupported type \'' . $type . '\'' . PHP_EOL;
+            // echo __FUNCTION__ . '(' . HM_PrintTarget($instID) . '): unsupported type \'' . $type . '\'' . PHP_EOL;
             break;
     }
     return $r;
@@ -500,13 +500,13 @@ function HM_ThermoToggleBoost($instID)
             $r = @RequestAction(IPS_GetObjectIDByIdent('BOOST_MODE', $chan1), $new_boost);
             $duration = round(microtime(true) - $time_start, 2);
             if ($r == false) {
-                echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
+                // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
                 $n = HM_PauseWrites();
                 IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan1) . '\\BOOST_MODE, ' . bool2str($new_boost) . ') failed after ' . $duration . 's, paused ' . $n . 's');
             }
             break;
         default:
-            echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . '): unsupported type \'' . $type . '\'' . PHP_EOL;
+            // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . '): unsupported type \'' . $type . '\'' . PHP_EOL;
             break;
     }
     return $r;
@@ -528,13 +528,13 @@ function HM_ThermoSetControlMode($instID, $mode)
             $r = @HM_WriteValueInteger($chan1, 'CONTROL_MODE', $mode);
             $duration = round(microtime(true) - $time_start, 2);
             if ($r == false) {
-                echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
+                // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
                 $n = HM_PauseWrites();
                 IPS_LogMessage(__FUNCTION__, 'HM_WriteValueInteger(' . HM_PrintTarget($chan1) . '\\CONTROL_MODE, ' . $mode . ') failed after ' . $duration . 's, paused ' . $n . 's');
             }
             break;
         default:
-            echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . '): unsupported type \'' . $type . '\'' . PHP_EOL;
+            // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . '): unsupported type \'' . $type . '\'' . PHP_EOL;
             break;
     }
     return $r;
@@ -556,13 +556,13 @@ function HM_ThermoSetWindowState($instID, $state)
             $r = @HM_WriteValueInteger($target, 'WINDOW_STATE', $state);
             $duration = round(microtime(true) - $time_start, 2);
             if ($r == false) {
-                echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
+                // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . ') failed after ' . $duration . 's' . PHP_EOL;
                 $n = HM_PauseWrites();
                 IPS_LogMessage(__FUNCTION__, 'HM_WriteValueInteger(' . HM_PrintTarget($chan1) . '\\WINDOW_STATE, $state) failed after ' . $duration . 's, paused ' . $n . 's');
             }
             break;
         default:
-            echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . '): unsupported type \'' . $type . '\'' . PHP_EOL;
+            // echo __FUNCTION__ . '(' . HM_PrintTarget($chan1) . '): unsupported type \'' . $type . '\'' . PHP_EOL;
             break;
     }
     return $r;
@@ -578,7 +578,7 @@ function HM_ShutterMoveUp($instID)
     $r = @RequestAction(IPS_GetObjectIDByIdent('LEVEL', $chan4), $level);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($chan4) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan4) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan4) . '\\LEVEL, ' . $level . ') failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -593,7 +593,7 @@ function HM_ShutterMoveDown($instID)
     $r = @RequestAction(IPS_GetObjectIDByIdent('LEVEL', $chan4), $level);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($chan4) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan4) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan4) . '\\LEVEL, ' . $level . ') failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -607,7 +607,7 @@ function HM_ShutterStop($instID)
     $r = @HM_WriteValueBoolean($chan4, 'STOP', true);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($chan4) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan4) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'HM_WriteValueBoolean(' . HM_PrintTarget($chan4) . '\\STOP, true) failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -627,7 +627,7 @@ function HM_ShutterMove($instID, $level)
     $r = @RequestAction(IPS_GetObjectIDByIdent('LEVEL', $chan4), $level);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($chan4) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan4) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan4) . '\\LEVEL, ' . $c_level . ') failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -644,7 +644,7 @@ function HM_ShutterStepUp($instID)
     $r = @RequestAction(IPS_GetObjectIDByIdent('LEVEL', $chan4), $level);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($chan4) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan4) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan4) . '\\LEVEL, ' . $level . ') failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -661,7 +661,7 @@ function HM_ShutterStepDown($instID)
     $r = @RequestAction(IPS_GetObjectIDByIdent('LEVEL', $chan4), $level);
     $duration = round(microtime(true) - $time_start, 2);
     if ($r == false) {
-        echo __FUNCTION__ . '(' . HM_PrintTarget($chan4) . ') failed after ' . $duration . 's' . PHP_EOL;
+        // echo __FUNCTION__ . '(' . HM_PrintTarget($chan4) . ') failed after ' . $duration . 's' . PHP_EOL;
         $n = HM_PauseWrites();
         IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan4) . '\\LEVEL, ' . $level . ') failed after ' . $duration . 's, paused ' . $n . 's');
     }
@@ -687,7 +687,7 @@ function HM_ShutterSyncLevel($instID)
             $r = @RequestAction(IPS_GetObjectIDByIdent('LEVEL', $chan4), $actual_level);
             $duration = round(microtime(true) - $time_start, 2);
             if ($r == false) {
-                echo __FUNCTION__ . '(' . HM_PrintTarget($chan4) . ') failed after ' . $duration . 's' . PHP_EOL;
+                // echo __FUNCTION__ . '(' . HM_PrintTarget($chan4) . ') failed after ' . $duration . 's' . PHP_EOL;
                 $n = HM_PauseWrites();
                 IPS_LogMessage(__FUNCTION__, 'RequestAction(' . HM_PrintTarget($chan4) . '\\LEVEL, ' . $actual_level . ') failed after ' . $duration . 's, paused ' . $n . 's');
             }
@@ -1051,4 +1051,62 @@ function CreateVariable(int $parent, string $ident, string $name, int $varType, 
         IPS_SetPosition($varID, $pos);
     }
     return $varID;
+}
+
+function IsGUID(string $guid)
+{
+    $pattern = '/^(\{)?[a-f0-9]{8}-([a-f0-9]{4}-){3}[a-f0-9]{12}(?(1)\})$/i';
+    if (preg_match($pattern, $guid)) {
+        return true;
+    } else {
+        return false;
+    }
+}
+
+function SearchPresentationTemplate(string $presentation, string $template = '')
+{
+    if (IPS_GetKernelVersion() < 8.0) {
+        return false;
+    }
+
+    $r = [];
+
+    if (IsGUID($presentation)) {
+        $pGUID = $presentation;
+    } else {
+        $pGUID = '';
+        $presV = json_decode(IPS_GetPresentations(), true);
+        foreach ($presV as $pres) {
+            if ($pres['caption'] == $presentation) {
+                $pGUID = $pres['id'];
+                break;
+            }
+        }
+    }
+    if ($pGUID == '') {
+        return false;
+    }
+
+    $r['PRESENTATION'] = $pGUID;
+
+    if ($template != '') {
+        if (IsGUID($template)) {
+            $tGUID = $template;
+        } else {
+            $tGUID = '';
+            foreach (IPS_GetTemplateListByPresentation($pGUID) as $tID) {
+                $templ = IPS_GetTemplate($tID);
+                if ($templ['DisplayName'] == $template) {
+                    $tGUID = $tID;
+                    break;
+                }
+            }
+            if ($tGUID == '') {
+                return false;
+            }
+        }
+        $r['TEMPLATE'] = $tGUID;
+    }
+
+    return $r;
 }

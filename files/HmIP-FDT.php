@@ -51,7 +51,8 @@ $setting = [
         'LEVEL' => [
             'name'          => 'Helligkeit',
             'doArchive'     => true,
-            'customProfile' => 'Local.Brightness',
+            'customProfile' => '~Intensity.1',
+            'customAction'  => 'HM.SetDimmerLevel',
         ],
         'LEVEL_STATUS' => [
             'isHidden' => true,
@@ -65,7 +66,13 @@ $setting = [
         'SECTION_STATUS' => [
             'isHidden' => true,
         ],
-
+        'STATE' => [
+            'name'          => 'Schalter',
+            'create'        => true,
+            'variablenTyp'  => VARIABLETYPE_BOOLEAN,
+            'customProfile' => '~Switch',
+            'customAction'  => 'HM.SetDimmerState',
+        ],
     ],
 ];
 

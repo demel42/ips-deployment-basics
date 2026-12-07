@@ -13,6 +13,9 @@ $setting = [
         'ACTUAL_TEMPERATURE_STATUS' => [
             'isHidden' => true,
         ],
+        'CONFIG_PENDING' => [
+            'isHidden' => true,
+        ],
         'ERROR_CODE' => [
             'isHidden' => true,
         ],
@@ -36,9 +39,6 @@ $setting = [
         ],
         'RSSI_PEER' => [
             'doArchive' => true,
-        ],
-        'CONFIG_PENDING' => [
-            'isHidden' => true,
         ],
         'UPDATE_PENDING' => [
             'isHidden' => true,

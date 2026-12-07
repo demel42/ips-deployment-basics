@@ -39,7 +39,7 @@ $setting = [
         'LEVEL' => [
             'name'          => 'Helligkeit',
             'doArchive'     => true,
-            'customProfile' => 'Local.Brightness',
+            'customProfile' => '~Intensity.1',
         ],
         'LEVEL_REAL' => [
             'isHidden' => true,

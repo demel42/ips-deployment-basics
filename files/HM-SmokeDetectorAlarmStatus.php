@@ -15,21 +15,21 @@ $setting = [
     'Associations' => [
         0 => [
             'Value' => 0.0,
-            'Name'  => 'Ruhezustand',
+            'Name'  => 'OK',
             'Icon'  => '',
-            'Color' => -1,
+            'Color' => 0xB1DD8B,
         ],
         1 => [
             'Value' => 1.0,
-            'Name'  => 'Alarm (Auslöser)',
+            'Name'  => 'Alarm',
             'Icon'  => '',
             'Color' => 0xEE0000,
         ],
         2 => [
             'Value' => 2.0,
-            'Name'  => 'Einbruch-Alarm',
+            'Name'  => 'Einbruch',
             'Icon'  => '',
-            'Color' => -1,
+            'Color' => 0xFEFB41,
         ],
         3 => [
             'Value' => 3.0,

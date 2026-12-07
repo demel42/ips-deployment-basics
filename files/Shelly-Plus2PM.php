@@ -22,13 +22,21 @@ $setting = [
         'position' => 13,
     ],
     'Power0' => [
-        'name'      => 'Leistung 1',
-        'position'  => 14,
+        'name'               => 'Leistung 1',
+        'position'           => 14,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{51ED7B46-1CF9-CA31-F00E-554FC271B026}',	// Local.Leistung (Basis W)
+        ],
         'doArchive' => true,
     ],
     'TotalEnergy0' => [
-        'name'            => 'Gesamtverbrauch 1',
-        'position'        => 15,
+        'name'               => 'Gesamtverbrauch 1',
+        'position'           => 15,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{9D141F21-D7B4-0E6E-48A8-83A3B091A1FB}',	// Local.Energie (Basis kWh)
+        ],
         'doArchive'       => true,
         'aggregationType' => 1,
         'ignoreZeros'     => true,
@@ -47,13 +55,21 @@ $setting = [
         'position' => 23,
     ],
     'Power1' => [
-        'name'      => 'Leistung 2',
-        'position'  => 24,
+        'name'               => 'Leistung 2',
+        'position'           => 24,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{51ED7B46-1CF9-CA31-F00E-554FC271B026}',	// Local.Leistung (Basis W)
+        ],
         'doArchive' => true,
     ],
     'TotalEnergy1' => [
-        'name'            => 'Gesamtverbrauch 2',
-        'position'        => 25,
+        'name'               => 'Gesamtverbrauch 2',
+        'position'           => 25,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{9D141F21-D7B4-0E6E-48A8-83A3B091A1FB}',	// Local.Energie (Basis kWh)
+        ],
         'doArchive'       => true,
         'aggregationType' => 1,
         'ignoreZeros'     => true,

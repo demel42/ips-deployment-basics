@@ -20,8 +20,12 @@ $setting = [
         'position' => 22,
     ],
     'Shelly_Power0' => [
-        'name'      => 'Phase A Leistung',
-        'position'  => 23,
+        'name'               => 'Phase A Leistung',
+        'position'           => 23,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}', // Value Presentation
+            'TEMPLATE'     => '{51ED7B46-1CF9-CA31-F00E-554FC271B026}', // Local.Leistung (Basis W)
+        ],
         'doArchive' => true,
     ],
     'Shelly_PowerFactor0' => [
@@ -29,15 +33,23 @@ $setting = [
         'position' => 24,
     ],
     'Shelly_Total0' => [
-        'name'            => 'Phase A Gesamt Verbrauch',
-        'position'        => 25,
-        'doArchive'       => true,
+        'name'               => 'Phase A Gesamt Verbrauch',
+        'position'           => 25,
+        'doArchive'          => true,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{9D141F21-D7B4-0E6E-48A8-83A3B091A1FB}',	// Local.Energie (Basis kWh)
+        ],
         'aggregationType' => 1,
         'ignoreZeros'     => true,
     ],
     'Shelly_TotalReturned0' => [
-        'name'     => 'Phase A Gesamt Einspeisung',
-        'position' => 26,
+        'name'               => 'Phase A Gesamt Einspeisung',
+        'position'           => 26,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{9D141F21-D7B4-0E6E-48A8-83A3B091A1FB}',	// Local.Energie (Basis kWh)
+        ],
     ],
     'Shelly_Voltage1' => [
         'name'     => 'Phase B Spannung',
@@ -48,8 +60,12 @@ $setting = [
         'position' => 32,
     ],
     'Shelly_Power1' => [
-        'name'      => 'Phase B Leistung',
-        'position'  => 33,
+        'name'               => 'Phase B Leistung',
+        'position'           => 33,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}', // Value Presentation
+            'TEMPLATE'     => '{51ED7B46-1CF9-CA31-F00E-554FC271B026}', // Local.Leistung (Basis W)
+        ],
         'doArchive' => true,
     ],
     'Shelly_PowerFactor1' => [
@@ -57,15 +73,23 @@ $setting = [
         'position' => 34,
     ],
     'Shelly_Total1' => [
-        'name'            => 'Phase B Gesamt Verbrauch',
-        'position'        => 35,
+        'name'               => 'Phase B Gesamt Verbrauch',
+        'position'           => 35,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{9D141F21-D7B4-0E6E-48A8-83A3B091A1FB}',	// Local.Energie (Basis kWh)
+        ],
         'doArchive'       => true,
         'aggregationType' => 1,
         'ignoreZeros'     => true,
     ],
     'Shelly_TotalReturned1' => [
-        'name'     => 'Phase B Gesamt Einspeisung',
-        'position' => 36,
+        'name'               => 'Phase B Gesamt Einspeisung',
+        'position'           => 36,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{9D141F21-D7B4-0E6E-48A8-83A3B091A1FB}',	// Local.Energie (Basis kWh)
+        ],
     ],
     'Shelly_Voltage2' => [
         'name'     => 'Phase C Spannung',
@@ -76,8 +100,16 @@ $setting = [
         'position' => 42,
     ],
     'Shelly_Power2' => [
-        'name'      => 'Phase C Leistung',
-        'position'  => 43,
+        'name'               => 'Phase C Leistung',
+        'position'           => 43,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}', // Value Presentation
+            'TEMPLATE'     => '{51ED7B46-1CF9-CA31-F00E-554FC271B026}', // Local.Leistung (Basis W)
+        ],
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{9D141F21-D7B4-0E6E-48A8-83A3B091A1FB}',	// Local.Energie (Basis kWh)
+        ],
         'doArchive' => true,
     ],
     'Shelly_PowerFactor2' => [
@@ -85,15 +117,23 @@ $setting = [
         'position' => 44,
     ],
     'Shelly_Total2' => [
-        'name'            => 'Phase C Gesamt Verbrauch',
-        'position'        => 45,
+        'name'               => 'Phase C Gesamt Verbrauch',
+        'position'           => 45,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{9D141F21-D7B4-0E6E-48A8-83A3B091A1FB}',	// Local.Energie (Basis kWh)
+        ],
         'doArchive'       => true,
         'aggregationType' => 1,
         'ignoreZeros'     => true,
     ],
     'Shelly_TotalReturned2' => [
-        'name'     => 'Phase C Gesamt Einspeisung',
-        'position' => 46,
+        'name'               => 'Phase C Gesamt Einspeisung',
+        'position'           => 46,
+        'customPresentation' => [
+            'PRESENTATION' => '{3319437D-7CDE-699D-750A-3C6A3841FA75}',	// Value Presentation
+            'TEMPLATE'     => '{9D141F21-D7B4-0E6E-48A8-83A3B091A1FB}',	// Local.Energie (Basis kWh)
+        ],
     ],
 
     'Shelly_CurrentN' => [
