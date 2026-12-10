@@ -27,7 +27,7 @@ PresentationTemplate_Extract('Local.Strahler', true);
 PresentationTemplate_Extract('Local.Stromversorgung', true);
 PresentationTemplate_Extract('Local.Tischlampe', true);
 PresentationTemplate_Extract('Local.Ventilator', true);
-*/
+ */
 
 /*
 PresentationTemplate_Create('HM.Contact', true);
