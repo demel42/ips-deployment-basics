@@ -1,6 +1,6 @@
 {
-    "version": 34,
-    "tstamp": 1796650330,
+    "version": 35,
+    "tstamp": 1796897518,
     "files": [
         {
             "filename": "instance-revise-helper.php",
@@ -977,7 +977,6 @@
             "name": "Hilfsfunktionen",
             "requires": [
                 "Geräte-Typen",
-                "Aktions-Scripte",
                 "NoticeBase"
             ]
         },
@@ -1210,6 +1209,155 @@
             "filename": "HM-RGBW-Saturation.php",
             "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Variablenprofile",
             "name": "HM.RGBW_Saturation",
+            "requires": []
+        },
+        {
+            "filename": "template-helper.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Hilfsfunktionen für Darstellungs-Vorlagen",
+            "requires": [
+                "GLOBAL_HELPER",
+                "PRESENTATIONTEMPLATE_HELPER"
+            ]
+        },
+        {
+            "filename": "create_template.php",
+            "location": "Scripte\\System-Scripte",
+            "name": "Darstellungs-Vorlagen anlegen",
+            "requires": [
+                "PRESENTATIONTEMPLATE_HELPER"
+            ]
+        },
+        {
+            "filename": "Template_Local-AnAus.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.AnAus",
+            "requires": []
+        },
+        {
+            "filename": "Template_HM-Contact.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "HM.Contact",
+            "requires": []
+        },
+        {
+            "filename": "Template_HM-Door.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "HM.Door",
+            "requires": []
+        },
+        {
+            "filename": "Template_HM-Window.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "HM.Window",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Deckenleuchte.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Deckenleuchte",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Energie-Basis-Wh.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Energie (Basis Wh)",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Energie-Basis-kWh.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Energie (Basis kWh)",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Flutlicht.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Flutlicht",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Leistung-Basis-W.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Leistung (Basis W)",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Leistung-Basis-kW.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Leistung (Basis kW)",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Leuchte.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Leuchte",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Leuchtturm.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Leuchtturm",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Licht.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Licht",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Lichterkette.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Lichterkette",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Poller.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Poller",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Raumtemperatur.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Raumtemperatur",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Steckdose.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Steckdose",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Stehlampe.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Stehlampe",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Strahler.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Strahler",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Stromversorgung.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Stromversorgung",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Tischlampe.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Tischlampe",
+            "requires": []
+        },
+        {
+            "filename": "Template_Local-Ventilator.php",
+            "location": "Scripte\\System-Scripte\\Hilfsfunktionen für Darstellungs-Vorlagen",
+            "name": "Local.Ventilator",
             "requires": []
         }
     ]
