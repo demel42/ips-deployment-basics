@@ -1,6 +1,6 @@
 {
-    "version": 39,
-    "tstamp": 1796900680,
+    "version": 40,
+    "tstamp": 1797088678,
     "files": [
         {
             "filename": "instance-revise-helper.php",
@@ -1174,12 +1174,6 @@
             "requires": [
                 "GLOBAL_HELPER"
             ]
-        },
-        {
-            "filename": "list_childs-of-parent.php",
-            "location": "Scripte\\System-Scripte",
-            "name": "Liste der Children eines Parent",
-            "requires": []
         },
         {
             "filename": "HM-RGBW-Level.php",
